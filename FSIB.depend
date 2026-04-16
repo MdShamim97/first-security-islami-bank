@@ -1,0 +1,26 @@
+# depslib dependency file v1.0
+1756361673 source:f:\programming\fsib\auth.c
+	<stdio.h>
+	<string.h>
+	<stdbool.h>
+	"Auth.h"
+	"file_handle.h"
+
+1756361525 f:\programming\fsib\auth.h
+
+1756361609 source:f:\programming\fsib\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	"file_handle.h"
+
+1756311209 source:f:\programming\fsib\profile.c
+
+1756361448 f:\programming\fsib\file_handle.h
+
+1756361448 source:f:\programming\fsib\file_handle.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+	"file_handle.h"
+
